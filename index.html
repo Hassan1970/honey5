@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Honey Co. - Premium Raw Honey</title>
+    <meta name="description" content="Discover premium raw honey from local beekeepers. Shop our collection of pure, unfiltered honey varieties including wildflower, clover, and buckwheat honey.">
+    <meta name="author" content="Golden Honey Co.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Golden Honey Co. - Premium Raw Honey">
+    <meta property="og:description" content="Discover premium raw honey from local beekeepers. Shop our collection of pure, unfiltered honey varieties.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/hero-background.jpg">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Golden Honey Co. - Premium Raw Honey">
+    <meta name="twitter:description" content="Discover premium raw honey from local beekeepers.">
+    <meta name="twitter:image" content="images/hero-background.jpg">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="canonical" href="https://goldenhoney.com/">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navigation" class="nav-container">
+        <div class="nav-content">
+            <div class="nav-wrapper">
+                <!-- Logo -->
+                <a href="#home" class="logo">
+                    <div class="logo-icon">🍯</div>
+                    <span class="logo-text">Golden Honey Co.</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-desktop">
+                    <a href="#home" class="nav-link active" data-section="home">Home</a>
+                    <a href="#shop" class="nav-link" data-section="shop">Shop</a>
+                    <a href="#about" class="nav-link" data-section="about">About</a>
+                    <a href="#blog" class="nav-link" data-section="blog">Blog</a>
+                    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+                    <button class="cart-btn">
+                        <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="m1 1 4 4 2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="sr-only">Shopping cart</span>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="nav-mobile" id="mobileMenu">
+                <div class="nav-mobile-content">
+                    <a href="#home" class="nav-mobile-link" data-section="home">Home</a>
+                    <a href="#shop" class="nav-mobile-link" data-section="shop">Shop</a>
+                    <a href="#about" class="nav-mobile-link" data-section="about">About</a>
+                    <a href="#blog" class="nav-mobile-link" data-section="blog">Blog</a>
+                    <a href="#contact" class="nav-mobile-link" data-section="contact">Contact</a>
+                    <button class="cart-btn-mobile">
+                        <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="m1 1 4 4 2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span>Cart (0)</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="page-section active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="hero-background">
+                    <div class="hero-overlay"></div>
+                </div>
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            Pure, Natural
+                            <span class="hero-title-accent">Golden Honey</span>
+                        </h1>
+                        <p class="hero-description">
+                            Discover our premium collection of raw, unfiltered honey sourced from local beekeepers. 
+                            Each jar is crafted with love and dedication to bring you nature's sweetest gift.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" data-section="shop">Shop Now</button>
+                            <button class="btn btn-outline" data-section="about">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="container">
+                    <h2 class="section-title">Why Choose Our Honey?</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <circle cx="12" cy="8" r="6"></circle>
+                                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Premium Quality</h3>
+                            <p class="feature-description">100% pure, raw honey with no additives or processing</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <rect width="16" height="13" x="6" y="4" rx="2"></rect>
+                                    <circle cx="12" cy="11" r="2"></circle>
+                                    <path d="m7 9-3 3 3 3"></path>
+                                    <path d="m17 9 3 3-3 3"></path>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Fast Delivery</h3>
+                            <p class="feature-description">Free shipping on orders over $50 with quick delivery</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Quality Guaranteed</h3>
+                            <p class="feature-description">30-day money-back guarantee on all products</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5Z"></path>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Supporting Local</h3>
+                            <p class="feature-description">Partnering with local beekeepers and sustainable practices</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section">
+                <div class="container">
+                    <h2 class="cta-title">Ready to Taste Nature's Sweetness?</h2>
+                    <p class="cta-description">
+                        Explore our premium honey collection and discover the difference that quality makes.
+                    </p>
+                    <button class="btn btn-primary btn-large" data-section="shop">Start Shopping</button>
+                </div>
+            </section>
+        </section>
+
+        <!-- Shop Section -->
+        <section id="shop" class="page-section">
+            <!-- Shop Header -->
+            <div class="shop-header">
+                <div class="container">
+                    <h1 class="page-title">Our Honey Collection</h1>
+                    <p class="page-subtitle">Discover our carefully curated selection of premium honey varieties</p>
+                </div>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <div class="container">
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">All</button>
+                        <button class="filter-btn" data-category="raw">Raw Honey</button>
+                        <button class="filter-btn" data-category="flavored">Flavored Honey</button>
+                        <button class="filter-btn" data-category="products">Honey Products</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-section">
+                <div class="container">
+                    <div class="products-grid" id="productsGrid">
+                        <!-- Products will be dynamically loaded by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="page-section">
+            <!-- About Header -->
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">About Golden Honey Co.</h1>
+                    <p class="page-subtitle">Committed to bringing you the finest honey while supporting sustainable beekeeping</p>
+                </div>
+            </div>
+
+            <!-- Story Section -->
+            <div class="story-section">
+                <div class="container">
+                    <div class="story-grid">
+                        <div class="story-image">
+                            <img src="images/hero-background.jpg" alt="Beekeeping operation" class="story-img">
+                        </div>
+                        <div class="story-content">
+                            <h2 class="story-title">Our Story</h2>
+                            <div class="story-text">
+                                <p>
+                                    Founded in 2010 by passionate beekeepers Sarah and Michael Johnson, Golden Honey Co. 
+                                    began as a small family operation with just a few hives in the countryside. What started 
+                                    as a hobby quickly grew into a mission to share the incredible flavors and health benefits 
+                                    of pure, raw honey with the world.
+                                </p>
+                                <p>
+                                    Today, we work with over 50 local beekeepers across the region, maintaining the highest 
+                                    standards of quality and sustainability. Every jar of our honey tells a story of 
+                                    dedication, craftsmanship, and respect for nature.
+                                </p>
+                                <p>
+                                    We believe in transparency, quality, and supporting our local communities. When you 
+                                    choose Golden Honey Co., you're not just buying honey – you're supporting sustainable 
+                                    agriculture and helping preserve bee populations for future generations.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Values Section -->
+            <div class="values-section">
+                <div class="container">
+                    <h2 class="section-title">Our Values</h2>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <h3 class="value-title">Sustainability</h3>
+                            <p class="value-description">
+                                We practice sustainable beekeeping methods that protect bee populations and 
+                                preserve their natural habitats for future generations.
+                            </p>
+                        </div>
+                        <div class="value-card">
+                            <h3 class="value-title">Quality</h3>
+                            <p class="value-description">
+                                Our honey is raw, unfiltered, and never heated, preserving all the natural 
+                                enzymes, vitamins, and flavors that make honey so special.
+                            </p>
+                        </div>
+                        <div class="value-card">
+                            <h3 class="value-title">Community</h3>
+                            <p class="value-description">
+                                We support local beekeepers and communities, creating partnerships that 
+                                benefit everyone involved in the honey-making process.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Section -->
+            <div class="team-section">
+                <div class="container">
+                    <h2 class="section-title">Meet Our Team</h2>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <div class="team-avatar">👩‍🌾</div>
+                            <h3 class="team-name">Sarah Johnson</h3>
+                            <p class="team-role">Co-Founder & Head Beekeeper</p>
+                            <p class="team-description">
+                                Master beekeeper with 15+ years of experience in sustainable honey production.
+                            </p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-avatar">👨‍🌾</div>
+                            <h3 class="team-name">Michael Johnson</h3>
+                            <p class="team-role">Co-Founder & Quality Manager</p>
+                            <p class="team-description">
+                                Ensures every batch meets our strict quality standards and taste requirements.
+                            </p>
+                        </div>
+                        <div class="team-card">
+                            <div class="team-avatar">👩‍💼</div>
+                            <h3 class="team-name">Emma Rodriguez</h3>
+                            <p class="team-role">Customer Experience Manager</p>
+                            <p class="team-description">
+                                Dedicated to ensuring every customer has an exceptional experience with our products.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="page-section">
+            <!-- Blog Header -->
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">Honey Knowledge Hub</h1>
+                    <p class="page-subtitle">Discover insights about honey, beekeeping, health benefits, and sustainable practices</p>
+                </div>
+            </div>
+
+            <!-- Featured Post -->
+            <div class="featured-post-section">
+                <div class="container">
+                    <div class="featured-post">
+                        <div class="featured-post-image">
+                            <img src="images/hero-background.jpg" alt="The Health Benefits of Raw Honey" class="featured-img">
+                        </div>
+                        <div class="featured-post-content">
+                            <div class="featured-badge">Featured Post</div>
+                            <h2 class="featured-title">The Health Benefits of Raw Honey: What Science Says</h2>
+                            <p class="featured-excerpt">Discover the incredible health benefits of raw honey, from its antioxidant properties to its natural antibacterial effects.</p>
+                            <div class="featured-meta">
+                                <span class="meta-author">Sarah Johnson</span>
+                                <span class="meta-date">March 15, 2024</span>
+                            </div>
+                            <button class="btn btn-primary">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Posts -->
+            <div class="blog-posts-section">
+                <div class="container">
+                    <h2 class="section-title">Latest Articles</h2>
+                    
+                    <!-- Category Filter -->
+                    <div class="blog-filter">
+                        <button class="filter-btn active">All</button>
+                        <button class="filter-btn">Health & Wellness</button>
+                        <button class="filter-btn">Sustainability</button>
+                        <button class="filter-btn">Education</button>
+                        <button class="filter-btn">Behind the Scenes</button>
+                        <button class="filter-btn">Community</button>
+                    </div>
+
+                    <!-- Blog Grid -->
+                    <div class="blog-grid">
+                        <article class="blog-card">
+                            <div class="blog-image">
+                                <img src="images/hero-background.jpg" alt="Blog post" class="blog-img">
+                            </div>
+                            <div class="blog-content">
+                                <span class="blog-category">Sustainability</span>
+                                <h3 class="blog-title">Sustainable Beekeeping: Our Commitment to the Environment</h3>
+                                <p class="blog-excerpt">Learn about our sustainable beekeeping practices and how we're working to protect bee populations for future generations.</p>
+                                <div class="blog-meta">
+                                    <span class="meta-author">Michael Johnson</span>
+                                    <span class="meta-date">March 10, 2024</span>
+                                </div>
+                                <a href="#" class="blog-link">Read More</a>
+                            </div>
+                        </article>
+
+                        <article class="blog-card">
+                            <div class="blog-image">
+                                <img src="images/hero-background.jpg" alt="Blog post" class="blog-img">
+                            </div>
+                            <div class="blog-content">
+                                <span class="blog-category">Education</span>
+                                <h3 class="blog-title">How to Identify Pure, Quality Honey</h3>
+                                <p class="blog-excerpt">A comprehensive guide to identifying authentic, high-quality honey and avoiding adulterated products in the market.</p>
+                                <div class="blog-meta">
+                                    <span class="meta-author">Emma Rodriguez</span>
+                                    <span class="meta-date">March 5, 2024</span>
+                                </div>
+                                <a href="#" class="blog-link">Read More</a>
+                            </div>
+                        </article>
+
+                        <article class="blog-card">
+                            <div class="blog-image">
+                                <img src="images/hero-background.jpg" alt="Blog post" class="blog-img">
+                            </div>
+                            <div class="blog-content">
+                                <span class="blog-category">Education</span>
+                                <h3 class="blog-title">Honey Tasting Guide: Understanding Different Flavors</h3>
+                                <p class="blog-excerpt">Explore the diverse world of honey flavors and learn how to appreciate the subtle differences between varieties.</p>
+                                <div class="blog-meta">
+                                    <span class="meta-author">Sarah Johnson</span>
+                                    <span class="meta-date">February 28, 2024</span>
+                                </div>
+                                <a href="#" class="blog-link">Read More</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="newsletter-section">
+                <div class="container">
+                    <div class="newsletter-card">
+                        <h2 class="newsletter-title">Stay Updated</h2>
+                        <p class="newsletter-description">
+                            Subscribe to our newsletter for the latest honey insights, recipes, and beekeeping tips
+                        </p>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input" id="newsletterEmail">
+                            <button class="btn btn-primary" id="subscribeBtn">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="page-section">
+            <!-- Contact Header -->
+            <div class="page-header">
+                <div class="container">
+                    <h1 class="page-title">Get In Touch</h1>
+                    <p class="page-subtitle">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                </div>
+            </div>
+
+            <!-- Contact Content -->
+            <div class="contact-content">
+                <div class="container">
+                    <div class="contact-grid">
+                        <!-- Contact Form -->
+                        <div class="contact-form-container">
+                            <h2 class="form-title">Send us a Message</h2>
+                            <form class="contact-form" id="contactForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Full Name *</label>
+                                        <input type="text" id="name" name="name" class="form-input" required placeholder="Your full name">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email Address *</label>
+                                        <input type="email" id="email" name="email" class="form-input" required placeholder="your.email@example.com">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" id="subject" name="subject" class="form-input" placeholder="How can we help?">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea id="message" name="message" class="form-textarea" required rows="6" placeholder="Tell us about your inquiry..."></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                                    <span id="submitText">Send Message</span>
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- Contact Information -->
+                        <div class="contact-info">
+                            <h2 class="info-title">Contact Information</h2>
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="contact-item-title">Address</h3>
+                                        <p class="contact-item-text">123 Honey Lane<br>Sweet Valley, CA 90210</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="contact-item-title">Phone</h3>
+                                        <p class="contact-item-text">+1 (555) 123-4567</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                            <polyline points="22,6 12,13 2,6"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="contact-item-title">Email</h3>
+                                        <p class="contact-item-text">hello@goldenhoney.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                            <circle cx="12" cy="12" r="10"></circle>
+                                            <polyline points="12,6 12,12 16,14"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="contact-item-title">Business Hours</h3>
+                                        <p class="contact-item-text">
+                                            Monday - Friday: 9:00 AM - 6:00 PM<br>
+                                            Saturday: 10:00 AM - 4:00 PM<br>
+                                            Sunday: Closed
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="help-card">
+                                <h3 class="help-title">Need Help?</h3>
+                                <p class="help-description">
+                                    For immediate assistance with orders, product questions, or wholesale inquiries, 
+                                    please don't hesitate to reach out. We're here to help!
+                                </p>
+                                <p class="help-response">Response time: Within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <div class="toast-content">
+            <span id="toastMessage"></span>
+            <button id="toastClose" class="toast-close">&times;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
